@@ -1,6 +1,17 @@
 # Change Log
 Breaking changes and additions to to Onfleet SDK will be documented in this file.
 
+## [Unreleased]
+
+### Added Features
+
+- **Dispatcher override for the task completion geofence**
+
+### Added
+
+- `Onfleet.Task.allowCompletionOutsideGeofence` (`Bool`) indicates whether a dispatcher has allowed completion outside the task’s geofence. It defaults to `false` when a full task record omits the field.
+- `Onfleet.Organization.bulkPickupPackageCompletionReasons` (`[PackageCompletionReason]`) lists the organization’s package completion reasons for bulk pickup tasks.
+
 ## [0.48] - 2026-08-11
 
 ### Breaking Changes
